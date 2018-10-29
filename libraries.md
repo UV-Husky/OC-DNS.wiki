@@ -1,1 +1,0 @@
-These pages will hold everything regarding my libraries.
