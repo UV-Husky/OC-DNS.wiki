@@ -1,3 +1,5 @@
-Welcome to the OC-Script-Collection wiki!
+Welcome to the OC-DNS wiki!
 
-Here you can find everything regarding my scripts.
+Here you can find everything my DNS scripts.
+
+Nothing here yet.
