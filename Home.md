@@ -1,5 +1,5 @@
-Welcome to the OC-DNS wiki!
+##Welcome to the OC-DNS wiki!
 
-Here you can find everything about my DNS scripts.
+Here you can find everything about my DNS script.
 
 Nothing here yet.
