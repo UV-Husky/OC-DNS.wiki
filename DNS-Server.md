@@ -1,6 +1,6 @@
 ### Installation
 
-1. Computer (T2) with "Internet card" and internet access enabled in config (for installation).
+1. Computer (T2) with "network card" (and "Internet card" and internet access enabled in config (for installation)).
 2. Download the installation file with command: `wget https://raw.githubusercontent.com/SpaceBeeGaming/OC-DNS/master/bin/dns_installer.lua`
 3. Run the installer When it asks, choose `server` and then port to use. (also asks whether to enforce ipv4 addresses.)
 4. When it has downloaded it will ask whether to enable and start the service.
